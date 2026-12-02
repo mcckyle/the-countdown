@@ -28,24 +28,24 @@
   pointer-events: none;
   background:
     radial-gradient(
-      ellipse at 18% 12%,
-      rgba(137, 75, 40, 0.11),
+      ellipse at 16% 12%,
+      rgba(105, 75, 42, 0.095),
       transparent 38%
     ),
     radial-gradient(
-      ellipse at 86% 68%,
-      rgba(91, 49, 68, 0.09),
-      transparent 35%
+      ellipse at 86% 65%,
+      rgba(40, 76, 51, 0.105),
+      transparent 38%
     ),
     radial-gradient(
       ellipse at 50% 100%,
-      rgba(116, 67, 39, 0.055),
+      rgba(103, 52, 55, 0.045),
       transparent 42%
     );
 }
 
 /* ====================================
-   App Main Layout Styles.
+   App Main Content Layout Styles.
 ======================================= */
 .main {
   display: flex;

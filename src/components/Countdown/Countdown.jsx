@@ -1,6 +1,6 @@
 //Filename: Countdown.jsx
 //Author: Kyle McColgan
-//Date: 23 October 2026
+//Date: 1 December 2026
 //Description: This file contains the parent component for the Countdown React project.
 
 import { useState, useEffect } from "react";
@@ -52,8 +52,8 @@ function Countdown({ targetDate })
         aria-labelledby="complete-title"
       >
         <p className="complete-date">{formattedDate}</p>
-        <h2 id="complete-title" className="complete-title">Happy Halloween</h2>
-        <p className="complete-subtitle">Celebrating the ancient traditions of All Hallows' Eve.</p>
+        <h2 id="complete-title" className="complete-title">Merry Christmas</h2>
+        <p className="complete-subtitle">Celebrating the tradition of Christmas.</p>
       </section>
     );
   }

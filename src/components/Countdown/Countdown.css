@@ -41,7 +41,7 @@
 
   line-height: 0.85;
   letter-spacing: -0.065em;
-  text-shadow: 0 0 40px rgba(227, 161, 106, 0.045);
+  text-shadow: 0 0 40px rgba(198, 170, 121, 0.045);
 
   animation: countdown-tick 350ms var(--ease-out) both;
 }

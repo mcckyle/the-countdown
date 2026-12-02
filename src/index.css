@@ -5,22 +5,24 @@
 ======================================= */
 :root {
   color-scheme: dark;
-  --color-bg: #090807;
-  --color-bg-soft: #100c0b;
-  --color-surface: #151211;
-  --color-surface-hover: #1c1614;
+  --color-bg: #090b09;
+  --color-bg-soft: #0e110e;
+  --color-surface: #151914;
+  --color-surface-hover: #1c211b;
 
-  --color-text: #f5f0e9;
-  --color-text-muted: #a59b93;
-  --color-text-subtle: #706760;
+  --color-text: #f3eee5;
+  --color-text-muted: #aaa69d;
+  --color-text-subtle: #77766e;
 
-  --color-border: rgba(245, 240, 233, 0.1);
-  --color-border-strong: rgba(245, 240, 233, 0.19);
+  /* Christmas Accents. */
+  --color-accent: #c6aa79;
+  --color-accent-bright: #dfc397;
+  --color-accent-soft: rgba(198, 170, 121, 0.12);
+  --color-secondary: #728c75;
+  --color-holiday: #895052;
 
-  --color-accent: #c47a45;
-  --color-accent-bright: #e3a16a;
-  --color-accent-soft: rgba(196, 122, 69, 0.12);
-  --color-secondary: #a58a9c;
+  --color-border: rgba(243, 238, 229, 0.09);
+  --color-border-strong: rgba(243, 238, 229, 0.17);
 
   --font-body:
     "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
@@ -64,7 +66,7 @@ body {
   background: linear-gradient(
     180deg,
     var(--color-bg) 0%,
-    #0b0908 48%,
+    #0a0d0a 52%,
     var(--color-bg-soft) 100%
   );
   color: var(--color-text);
@@ -99,6 +101,10 @@ select,
 textarea {
   font: inherit;
 }
+button,
+input {
+  color: inherit;
+}
 
 /* ====================================
    Links Styles.
@@ -117,7 +123,7 @@ a:hover {
    Accessibility Styles.
 ======================================= */
 :focus-visible {
-  outline: 2px solid var(--color-accent-bright);
+  outline: 2px solid var(--color-accent);
   outline-offset: 4px;
 }
 
@@ -126,7 +132,7 @@ a:hover {
 ======================================= */
 ::selection {
   background: var(--color-accent);
-  color: #090807;
+  color: var(--color-bg);
 }
 
 /* ====================================

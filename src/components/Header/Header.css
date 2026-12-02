@@ -35,7 +35,7 @@
   font-size: clamp(4.5rem, 9vw, 7.5rem);
   font-weight: 600;
   letter-spacing: -0.065em;
-  text-shadow: 0 0 48px rgba(196, 122, 69, 0.055);
+  text-shadow: 0 0 48px rgba(198, 170, 121, 0.055);
   text-wrap: balance;
 }
 

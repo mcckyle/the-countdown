@@ -1,6 +1,6 @@
 //Filename: App.jsx
 //Author: Kyle McColgan
-//Date: 23 October 2026
+//Date: 1 December 2026
 //Description: This file contains the entry component for the Countdown React project.
 
 import { useState } from "react";
@@ -11,11 +11,11 @@ import Footer from "./components/Footer/Footer.jsx";
 import { getLocalDateString } from "./utils/timeUtils";
 import "./App.css";
 
-const INITIAL_TARGET_DATE = "2026-10-31T00:00:00";
+const INITIAL_TARGET_DATE = "2026-12-25T00:00:00";
 
 function App()
 {
-  //Target date: Halloween 2026 (October 31, 2026).
+  //Target date: Christmas 2026 (December 25, 2026).
   const [targetDate, setTargetDate] = useState(INITIAL_TARGET_DATE);
 
   const handleDateChange = (event) =>
@@ -37,7 +37,7 @@ function App()
           <Countdown targetDate={targetDate} />
           <DatePicker
             value={targetDate.split("T")[0]}
-            minDate={getLocalDateString}
+            minDate={getLocalDateString()}
             onChange={handleDateChange}
           />
         </main>
