@@ -5,24 +5,23 @@
 ======================================= */
 :root {
   color-scheme: dark;
-  --color-bg: #090b09;
-  --color-bg-soft: #0e110e;
-  --color-surface: #151914;
-  --color-surface-hover: #1c211b;
+  --color-bg: #080b12;
+  --color-bg-soft: #0d121c;
+  --color-surface: #151d2a;
+  --color-surface-hover: #1b2635;
 
-  --color-text: #f3eee5;
-  --color-text-muted: #aaa69d;
-  --color-text-subtle: #77766e;
+  --color-text: #f1f0ec;
+  --color-text-muted: #a5adbb;
+  --color-text-subtle: #747e8e;
 
-  /* Christmas Accents. */
-  --color-accent: #c6aa79;
-  --color-accent-bright: #dfc397;
-  --color-accent-soft: rgba(198, 170, 121, 0.12);
-  --color-secondary: #728c75;
-  --color-holiday: #895052;
+  /* New Year Accents. */
+  --color-accent: #d8bd89;
+  --color-accent-bright: #ead4a9;
+  --color-accent-soft: rgba(216, 189, 137, 0.12);
+  --color-secondary: #8d9db5;
 
-  --color-border: rgba(243, 238, 229, 0.09);
-  --color-border-strong: rgba(243, 238, 229, 0.17);
+  --color-border: rgba(225, 232, 242, 0.09);
+  --color-border-strong: rgba(225, 232, 242, 0.18);
 
   --font-body:
     "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
@@ -30,7 +29,7 @@
   --font-display: "Cormorant Garamond", Georgia, serif;
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --transition: 260ms var(--ease-out);
+  --transition: 240ms var(--ease-out);
   --transition-fast: 160ms var(--ease-out);
 }
 
@@ -63,12 +62,7 @@ html {
 body {
   min-height: 100vh;
   margin: 0;
-  background: linear-gradient(
-    180deg,
-    var(--color-bg) 0%,
-    #0a0d0a 52%,
-    var(--color-bg-soft) 100%
-  );
+  background: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-body);
   line-height: 1.5;

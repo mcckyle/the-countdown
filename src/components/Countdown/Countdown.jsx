@@ -1,6 +1,6 @@
 //Filename: Countdown.jsx
 //Author: Kyle McColgan
-//Date: 1 December 2026
+//Date: 30 December 2026
 //Description: This file contains the parent component for the Countdown React project.
 
 import { useState, useEffect } from "react";
@@ -33,7 +33,7 @@ function Countdown({ targetDate })
     return () => window.clearInterval(timer);
   }, [targetDate]);
 
-  const complete = Object.values(timeLeft).every(value => value <= 0);
+  const complete = timeLeft.total <= 0;
   const formattedDate = new Date(targetDate).toLocaleDateString(
     "en-US",
     {
@@ -52,8 +52,8 @@ function Countdown({ targetDate })
         aria-labelledby="complete-title"
       >
         <p className="complete-date">{formattedDate}</p>
-        <h2 id="complete-title" className="complete-title">Merry Christmas</h2>
-        <p className="complete-subtitle">Celebrating the tradition of Christmas.</p>
+        <h2 id="complete-title" className="complete-title">Happy New Year</h2>
+        <p className="complete-subtitle">Wishing you a bright year ahead.</p>
       </section>
     );
   }
@@ -63,7 +63,7 @@ function Countdown({ targetDate })
       className="countdown"
       role="timer"
       aria-live="off"
-      aria-label={`Time remaining until the ${formattedDate}`}
+      aria-label={`Time remaining until ${formattedDate}`}
     >
       {UNITS.map(({ key, label }) => (
         <article

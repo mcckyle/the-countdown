@@ -1,6 +1,6 @@
 //Filename: DatePicker.jsx
 //Author: Kyle McColgan
-//Date: 1 October 2026
+//Date: 30 December 2026
 //Description: This file contains the entry component for the Countdown React project.
 
 import "./DatePicker.css";
@@ -24,7 +24,7 @@ export default function DatePicker ({ value, minDate, onChange })
         />
 
       <p id="countdown-date-help" className="date-help">
-        Choose a future celebration date.
+        Choose another date to count down to.
       </p>
     </div>
   );

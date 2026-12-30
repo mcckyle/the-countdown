@@ -4,12 +4,14 @@
    Header Hero Styles.
 ======================================= */
 .header {
-  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: clamp(0.85rem, 1.8vw, 1.2rem);
+  gap: clamp(0.9rem, 1.8vw, 1.2rem);
+
+  width: 100%;
+  padding-bottom: clamp(2rem, 4vw, 3rem);
 
   animation: fade-in 700ms var(--ease-out) 80ms both;
 }
@@ -18,7 +20,7 @@
    Header Eyebrow Styles.
 ======================================= */
 .header-eyebrow {
-  color: var(--color-text-muted);
+  color: var(--color-accent);
   font-size: 0.64rem;
   font-weight: 700;
   line-height: 1;
@@ -35,7 +37,7 @@
   font-size: clamp(4.5rem, 9vw, 7.5rem);
   font-weight: 600;
   letter-spacing: -0.065em;
-  text-shadow: 0 0 48px rgba(198, 170, 121, 0.055);
+  text-shadow: 0 0 48px rgba(216, 189, 137, 0.055);
   text-wrap: balance;
 }
 
@@ -56,6 +58,7 @@
 @media (max-width: 640px) {
   .header {
     gap: 0.9rem;
+    padding-bottom: 2rem;
   }
   .header-eyebrow {
     font-size: 0.58rem;
@@ -65,7 +68,6 @@
     font-size: clamp(3.5rem, 15vw, 5.5rem);
   }
   .header-subtitle {
-    max-width: 32ch;
     font-size: 0.84rem;
   }
 }
